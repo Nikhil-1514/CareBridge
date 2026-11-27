@@ -1,0 +1,6 @@
+{
+  "summary": "Corrected data model with distinct entities, event metadata, and accurate FHIR mappings.",
+  "updatedAt": "2026-11-27T14:24:57.565710300Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
