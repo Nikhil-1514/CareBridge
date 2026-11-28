@@ -20,7 +20,7 @@ All data stored, manipulated, or synchronized across CareBridge is strictly synt
 
 - **Facility** – Healthcare service location:
   - `id (UUID)` – primary key
-  - `name` – facility name (e.g., `Shanti Nagar Sub-Centre`, `Rampur PHC`, `Kalyan Taluk CHC`, `District Hospital Sundargarh`)
+  - `name` – facility name (e.g., `Primary Health Centre Anandapuram`, `Community Health Centre Bheemunipatnam`, `Area Hospital Narsipatnam`, `King George Hospital (KGH)`)
   - `facility_type` – classification (`HSC` | `PHC` | `CHC` | `SDH` | `DH`)
   - `district` – district/administrative division
   - `contact` – synthetic phone/email contact info

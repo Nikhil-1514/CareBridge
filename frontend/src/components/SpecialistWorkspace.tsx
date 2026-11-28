@@ -263,7 +263,7 @@ export default function SpecialistWorkspace() {
               </span>
             </div>
             <p className="text-[11px] text-gray-600">
-              Consultant Physician · District Hospital Lakhimpur (Specialist Review Tier)
+              Consultant Physician · King George Hospital (KGH) (Specialist Review Tier)
             </p>
           </div>
         </div>

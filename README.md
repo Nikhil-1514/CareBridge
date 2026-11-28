@@ -143,5 +143,30 @@ pytest test_stage3.py test_stage4.py test_stage5.py test_stage6.py test_stage7.p
 
 ---
 
+## Regional Synthetic Dataset (Andhra Pradesh & Telangana)
+
+CareBridge is pre-seeded with a geographically grounded healthcare referral network across Andhra Pradesh and Telangana to provide high fidelity for rural-to-tertiary care coordination demonstrations:
+
+- **Primary Care (HSC / PHC)**:
+  - *Primary Health Centre Anandapuram* (Visakhapatnam District, AP)
+  - *Ayushman Arogya Mandir Sub-Centre Hasanparthy* (Hanumakonda District, Telangana)
+- **Secondary Care (CHC / Area Hospital)**:
+  - *Community Health Centre Bheemunipatnam* (Visakhapatnam District, AP)
+  - *Community Health Centre Wardhannapet* (Warangal District, Telangana)
+  - *Area Hospital Narsipatnam* (Anakapalli District, AP)
+  - *District Hospital Karimnagar* (Karimnagar District, Telangana)
+- **Tertiary & Teaching Referral Apex Hospitals**:
+  - *King George Hospital (KGH)* (Visakhapatnam, AP — attached to Andhra Medical College)
+  - *Mahatma Gandhi Memorial (MGM) Hospital* (Warangal, Telangana — attached to Kakatiya Medical College)
+  - *Government General Hospital (GGH)* (Guntur, AP — attached to Guntur Medical College)
+  - *SVRR Government General Hospital / Ruia Hospital* (Tirupati, AP — attached to SV Medical College)
+
+### Public Reference Facilities & Patient Privacy Notice
+- **Public Reference Names Only**: Names of real government hospitals and healthcare centres are referenced strictly as public administrative examples to demonstrate realistic referral routing hierarchies (PHC $\rightarrow$ CHC $\rightarrow$ SDH $\rightarrow$ DH/Teaching Hospital).
+- **No Live Services or Affiliation**: CareBridge does **not** claim any active affiliation, formal partnership, live system integration, or operational service connection with these institutions.
+- **Strictly Synthetic Patient Identities**: All 10 patient identities, demographics, contact numbers (`+91-91234-500xx`), addresses, and clinical presentations are 100% synthetic mock records. No actual patient records, Aadhaar numbers, or protected health information (PHI) are present in the platform.
+
+---
+
 ## License & Disclaimer
 This software is developed strictly for hackathon demonstration. All clinical records, patients, facilities, and diagnostic observations are synthetic mock data. The system does not claim HIPAA or Indian legal compliance and is strictly informational.

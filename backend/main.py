@@ -8,7 +8,12 @@ from sqlalchemy.orm import Session
 
 from database import Base, engine, get_db, migrate_db
 from routers import patients, facilities, referrals, specialist, diagnostics, tasks, fhir
-from seed import seed_if_empty, seed_diagnostics_if_empty, seed_tasks_if_empty
+from seed import (
+    seed_if_empty,
+    seed_diagnostics_if_empty,
+    seed_tasks_if_empty,
+    migrate_regional_seed_data,
+)
 
 
 @asynccontextmanager
@@ -17,12 +22,13 @@ async def lifespan(app: FastAPI):
     Base.metadata.create_all(bind=engine)
     # Ensure any new columns exist (non-destructive migration)
     migrate_db()
-    # Seed synthetic data once
+    # Seed synthetic data once & migrate existing records to regional dataset
     db = Session(engine)
     try:
         seed_if_empty(db)
         seed_diagnostics_if_empty(db)
         seed_tasks_if_empty(db)
+        migrate_regional_seed_data(db)
     finally:
         db.close()
     yield
